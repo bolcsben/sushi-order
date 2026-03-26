@@ -4,6 +4,8 @@ import { redirect } from "next/navigation";
 import { Order } from "@/lib/types";
 import { AdminDashboard } from "@/components/admin/admin-dashboard";
 
+export const dynamic = "force-dynamic";
+
 async function getOrders(): Promise<Order[]> {
   const service = createServiceClient();
   const { data, error } = await service

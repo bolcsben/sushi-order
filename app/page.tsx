@@ -3,6 +3,8 @@ import { createServiceClient } from "@/lib/supabase/server";
 import { MenuItem } from "@/lib/types";
 import { OrderingPage } from "@/components/ordering-page";
 
+export const dynamic = "force-dynamic";
+
 async function getMenu(): Promise<MenuItem[]> {
   const supabase = createServiceClient();
   const { data, error } = await supabase
